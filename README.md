@@ -84,9 +84,10 @@ learning:  [Linux internals & DevOps, networking & cloud, deep learning for CV, 
 <!-- Si les cartes ne s'affichent pas : déploie ta propre instance de anuraghazra/github-readme-stats sur Vercel
      et remplace "github-readme-stats.vercel.app" par ton URL Vercel dans les deux lignes ci-dessous. -->
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SamutourR115&cache_seconds=7200&show_icons=true&layout=compact&theme=shades-of-purple&border_radius=10" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamutourR115&langs_count=8&layout=compact&theme=shades-of-purple&border_radius=10" alt="Top Languages" />
+  <img height="170em" src="https://github-stats-extended.vercel.app/api?username=SamutourR115&cache_seconds=7200&show_icons=true&layout=compact&theme=shades-of-purple&border_radius=10" alt="GitHub Stats" />
+  <img height="170em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SamutourR115&langs_count=8&layout=compact&theme=shades-of-purple&border_radius=10" alt="Top Languages" />
 </p>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=SamutourR115&theme=shades-of-purple&hide_border=true&cache_seconds=86400" alt="GitHub Streak" />
 </p>
